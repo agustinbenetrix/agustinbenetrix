@@ -1,0 +1,102 @@
+[
+  {
+    "where": "Lunch seminar, International Tax Observatory, 13 November 2026",
+    "date": "2026-11-13",
+    "title": "Mind the Gap? Cross–Border Portfolio Equity and Wealth Inequality",
+    "url": "https://lnkd.in/eXukMBNE",
+    "image": "whats-new-lunch-seminar.png",
+    "alt": "Poster for the International Tax Observatory lunch seminar with Agustín Bénétrix, 13 November 2026",
+    "actions": [
+      {
+        "label": "Seminar details",
+        "url": "https://lnkd.in/eXukMBNE"
+      },
+      {
+        "label": "Read paper",
+        "url": "https://ideas.repec.org/p/tcd/tcduee/tep2426.html"
+      }
+    ],
+    "note": "Does cross-border equity investment bring countries’ wealth distributions closer together or push them apart? Paris School of Economics (Room R1-15) and online, 12:00–13:00 CET."
+  },
+  {
+    "where": "New working paper, Trinity Economic Papers, October 2026",
+    "date": "2026-10-16",
+    "title": "Mind the Gap? Cross–Border Portfolio Equity and Wealth Inequality",
+    "url": "https://ideas.repec.org/p/tcd/tcduee/tep2426.html",
+    "with": [
+      {
+        "name": "Simone Arrigoni",
+        "url": "https://www.simone-arrigoni.com/"
+      }
+    ],
+    "image": "whats-new-mind-the-gap.png",
+    "alt": "First page of Mind the Gap? Cross–Border Portfolio Equity and Wealth Inequality",
+    "actions": [
+      {
+        "label": "Read paper",
+        "url": "https://ideas.repec.org/p/tcd/tcduee/tep2426.html"
+      },
+      {
+        "label": "Abstract",
+        "url": "https://agustinbenetrix.org/2026/10/16/mind-the-gap-cross-border-portfolio-equity-and-wealth-inequality/"
+      }
+    ]
+  },
+  {
+    "where": "*Journal of International Economics*, September 2026",
+    "date": "2026-09-01",
+    "title": "The Elusive Link Between FDI and Economic Growth: Sectoral Heterogeneity and Global Value Chains",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0022199626001273",
+    "with": [
+      {
+        "name": "Hayley Pallan",
+        "url": "https://www.hayleyeconomics.com/"
+      },
+      {
+        "name": "Ugo Panizza",
+        "url": "https://www.upanizza.com/"
+      }
+    ],
+    "image": "whats-new-jie-2026.png",
+    "alt": "First page of The Elusive Link Between FDI and Economic Growth, Journal of International Economics",
+    "actions": [
+      {
+        "label": "Read paper",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0022199626001273"
+      },
+      {
+        "label": "Abstract",
+        "url": "https://agustinbenetrix.org/2026/05/25/the-elusive-link-between-fdi-and-economic-growth-sectoral-heterogeneity-and-global-value-chains/"
+      },
+      {
+        "label": "Data and replication codes",
+        "url": "https://data.mendeley.com/datasets/md9tt29pwn/1"
+      }
+    ]
+  },
+  {
+    "where": "New working paper, Trinity Economic Papers, September 2025",
+    "date": "2025-09-01",
+    "title": "Mapping Global Debt: A New Measure of Currency Dominance and Uncertainty Shock Effects",
+    "url": "https://ideas.repec.org/p/tcd/tcduee/tep1025.html",
+    "with": [
+      {
+        "name": "Beren Demirölmez",
+        "url": "https://berendemirolmez.com/"
+      }
+    ],
+    "image": "whats-new-global-debt.png",
+    "alt": "First page of Mapping Global Debt: A New Measure of Currency Dominance and Uncertainty Shock Effects",
+    "actions": [
+      {
+        "label": "Read paper",
+        "url": "https://ideas.repec.org/p/tcd/tcduee/tep1025.html"
+      },
+      {
+        "label": "Video presentation (28 May 2026)",
+        "url": "https://www.youtube.com/watch?v=HO5EUjvFwoM&t=21426s"
+      }
+    ],
+    "note": "Presented at the BIS-ECB-NBP External Statistics Conference (7:37:00 in the recording)."
+  }
+]
